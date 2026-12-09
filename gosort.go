@@ -1,5 +1,5 @@
 // Mathis Guillin-Goutte 260ADB198
-// Resources used: Chat gpt, link:
+// Resources used: Chat gpt, link: https://chatgpt.com/share/6b19bbc9-0c80-83eb-8b2b-2e8895ab9a44
 package main
 
 import (
@@ -9,7 +9,6 @@ import (
 )
 
 // Chat gpt prompt:"guide me for this project" and then I askek when I needed more information or when I was blocked. And I also used it to verified the whole project
-
 
 // Fill in your details: plain ASCII, no spaces (for example "Anna", "Berzina", "221RDB123").
 const (
@@ -53,6 +52,7 @@ func SplitChunks(nums []int, k int) [][]int {
 	}
 	return chunks
 }
+
 // chat gpt help a lot on this one, prompt "help me with MergeTwo"
 // MergeTwo merges two sorted slices into one new sorted slice.        (grade 6)
 func MergeTwo(a, b []int) []int {
@@ -72,7 +72,8 @@ func MergeTwo(a, b []int) []int {
 	result = append(result, b[j:]...)
 	return result
 }
-//for the next two I did them  by myself with some help and gpt confirmed to me that it was correct
+
+// for the next two I did them  by myself with some help and gpt confirmed to me that it was correct
 // MergeAll merges any number of sorted chunks into one sorted slice.  (grade 7)
 func MergeAll(chunks [][]int) []int {
 	// merge the chunks two by two, again and again, until only one is left
@@ -108,7 +109,6 @@ func SortChunks(chunks [][]int, sortFn func([]int)) {
 	}
 }
 
-
 // I did this part by myself with some help and gpt confirmed to me that it was correct
 
 // ConcurrentSort returns a new sorted slice with the numbers from nums,
@@ -121,6 +121,7 @@ func ConcurrentSort(nums []int) []int {
 	SortChunks(chunks, SortChunk)
 	return MergeAll(chunks)
 }
+
 // I did this partially by myself and gpt corrected me and confirmed to me that it was correct
 
 // ParseNumbers reads one integer per line from text. Blank lines are
