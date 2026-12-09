@@ -8,7 +8,8 @@ import (
 	"strings"
 )
 
-// Chat gpt prompt:"guide me for this project" and then I askek when I needed more information or when I was blocked.
+// Chat gpt prompt:"guide me for this project" and then I askek when I needed more information or when I was blocked. And I also used it to verified the whole project
+
 
 // Fill in your details: plain ASCII, no spaces (for example "Anna", "Berzina", "221RDB123").
 const (
